@@ -5,25 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Assinatura feita · Obra Assinada</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#122640">
 <link rel="icon" href="img/icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav"><a class="marca" href="./"><span class="marca__selo" aria-hidden="true">✓</span>Obra Assinada</a></header>
+<header class="topo"><a class="topo__nome" href="./">Obra Assinada</a></header>
 <main class="pagina">
-  <h1>Pronto, cartão cadastrado. ✓</h1>
+  <h1>Pronto, cartão cadastrado.</h1>
   <p>Seus 7 dias grátis começaram. Falta só um passo: diga pra gente <b>o produto</b> e <b>o estado</b> da sua lista. A vaga fica reservada pra você e a lista chega na segunda.</p>
-  <p><a class="pilula pilula--acento pilula--g" id="zap" href="#">Mandar produto e estado no WhatsApp</a></p>
-  <p class="rotulo">Se o pagamento ainda estiver em análise, o Mercado Pago te avisa por e-mail quando aprovar.</p>
+  <p>Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p>
+  <p><a class="botao" id="zap" href="./#contato">Mandar produto e estado no WhatsApp</a></p>
+  <p id="sem-zap" hidden>Estamos trocando o número do WhatsApp. Assim que o número novo estiver no ar ele aparece aqui e no site. Se preferir não esperar, você pode cancelar a assinatura na sua conta do Mercado Pago sem pagar nada.</p>
+  <p class="pequeno">Se o pagamento ainda estiver em análise, o Mercado Pago te avisa por e-mail quando aprovar.</p>
 </main>
 <script src="config.js"></script>
-<script>
-  const q = new URLSearchParams(location.search);
-  const id = q.get("preapproval_id") || "";
-  const msg = "Oi! Acabei de assinar a Obra Assinada" + (id ? " (assinatura " + id + ")" : "") +
-    ". Produto: ___ / Estado: ___ / Empresa: ___";
-  document.getElementById("zap").href = "https://wa.me/" + window.OA.whatsapp + "?text=" + encodeURIComponent(msg);
-</script>
+<script src="app.js"></script>
 </body>
 </html>

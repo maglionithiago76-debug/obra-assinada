@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Obra Assinada · Quem vai comprar o que a sua fábrica faz</title>
-<meta name="description" content="Toda semana, as obras públicas que acabaram de assinar contrato e vão comprar bloco, tubo, paver, concreto, asfalto e material elétrico. Com a construtora, o telefone e o link do contrato.">
+<meta name="description" content="Toda segunda, as obras públicas de SC, RS, PR, SP e MG que acabaram de assinar contrato e usam bloco, paver, meio-fio, tubo, asfalto, material elétrico e material de construção. Com a construtora, o telefone do cadastro e o link do contrato.">
 <meta name="theme-color" content="#122640">
 <meta property="og:title" content="Obra Assinada · Obras que acabaram de assinar contrato">
-<meta property="og:description" content="Toda semana, na sua fábrica: quem ganhou a obra, o que vai consumir e o link do contrato público.">
+<meta property="og:description" content="Toda semana, na sua fábrica: quem ganhou a obra, o que ela usa e o link do contrato público.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maglionithiago76-debug.github.io/obra-assinada/">
 <meta property="og:locale" content="pt_BR">
@@ -18,183 +18,266 @@
 <link rel="canonical" href="https://maglionithiago76-debug.github.io/obra-assinada/">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/stixtwotext-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/obra-meio-fio.webp" imagesrcset="img/obra-meio-fio-640.webp 640w, img/obra-meio-fio.webp 1200w" imagesizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Obra Assinada","description":"Lista semanal de obras públicas recém-contratadas para fábricas de material de construção.","url":"https://maglionithiago76-debug.github.io/obra-assinada/","telephone":"+55 35 92005-9158","areaServed":"BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Obra Assinada","description":"Lista semanal de obras públicas recém-contratadas para fábricas de material de construção.","url":"https://maglionithiago76-debug.github.io/obra-assinada/","areaServed":"BR"}</script>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
-<header class="nav" id="nav">
-  <a class="marca" href="#topo" aria-label="Obra Assinada, início"><span class="marca__selo" aria-hidden="true">✓</span>Obra Assinada</a>
-  <nav class="nav__links" aria-label="Principal">
-    <a class="pilula" href="#como">Como funciona</a>
-    <a class="pilula" href="#planos">Planos</a>
-    <a class="pilula pilula--acento" data-wa="Oi! Quero a amostra grátis do meu estado." href="#">Amostra grátis</a>
+<p class="aviso" id="aviso" hidden><span>Estamos trocando o número do WhatsApp. Os pedidos de amostra e as assinaturas reabrem assim que o número novo estiver no ar.</span></p>
+
+<header class="topo">
+  <a class="topo__nome" href="#inicio">Obra Assinada</a>
+  <nav class="topo__nav" aria-label="Principal">
+    <a href="#lista">A lista</a>
+    <a href="#como">Como funciona</a>
+    <a href="#volume">Volume</a>
+    <a href="#planos">Planos</a>
+    <a href="#vagas">Vagas</a>
   </nav>
 </header>
 
-<main id="topo">
+<main id="inicio">
 
-<!-- 1 · Hero -->
-<section class="hero" aria-labelledby="hero-titulo">
-  <p class="rotulo hero__sobre">Para fábricas de bloco, tubo, paver, concreto, asfalto e material elétrico</p>
-  <h1 class="hero__titulo" id="hero-titulo">
-    <span class="linha">A obra assinou</span>
-    <span class="linha">o contrato.</span>
-    <span class="linha linha--acento">Agora ela compra.</span>
-  </h1>
-  <p class="hero__sub">Toda segunda, no seu WhatsApp: as obras do seu estado que acabaram de assinar contrato e vão comprar o que a sua fábrica faz. Com a construtora, o telefone e o link oficial de cada uma. Só 1 fábrica por produto em cada estado.</p>
-  <div class="hero__acoes">
-    <a class="pilula pilula--acento pilula--g" data-wa="Oi! Quero a amostra grátis do meu estado." href="#">Quero a amostra grátis</a>
-    <a class="pilula pilula--linha pilula--g" href="#planos">Ver planos</a>
+<!-- The contract extract: a printed card with the site barrier stripe, beside the works themselves -->
+<section class="capa" aria-labelledby="capa-t">
+  <div class="capa__cartao">
+    <div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="capa__corpo">
+      <h1 id="capa-t"><span>A obra assinou o contrato.</span> <span>Agora ela compra.</span></h1>
+      <p class="capa__sub">Toda segunda, no seu WhatsApp: as obras de SC, RS, PR, SP e MG que acabaram de assinar contrato e usam o que a sua fábrica faz. Cada uma com a construtora, o telefone do cadastro e o link oficial do contrato.</p>
+      <p><a class="botao" data-wa="Oi! Quero a amostra grátis. Produto: ___ / Estado: ___ / Empresa: ___" data-off="Pedido de amostra reabre em breve" href="#contato">Quero a amostra do meu estado</a></p>
+      <p class="capa__nota">Amostra grátis, sem cartão: obras reais do seu estado, assinadas entre 15 e 45 dias atrás, cada uma com o link do contrato. As mais novas ficam com quem tem a vaga.</p>
+    </div>
+    <div class="capa__pe"><p>Para fábricas de bloco, paver, meio-fio, tubo, asfalto, material elétrico e material de construção. Só 1 fábrica por produto em cada estado.</p><p class="carimbo" aria-hidden="true">Assinado</p></div>
   </div>
-  <p class="rotulo hero__garantia">Amostra com obras reais do seu estado. Grátis, sem cartão.</p>
-  <p class="hero__rolar rotulo" aria-hidden="true">Role para ver um contrato virar cliente ↓</p>
+  <figure class="capa__foto">
+    <img class="on" src="img/obra-meio-fio.webp" srcset="img/obra-meio-fio-640.webp 640w, img/obra-meio-fio.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="900" alt="Obra de meio-fio e sarjeta numa rua ainda sem calçamento, com a linha de formas no centro" fetchpriority="high">
+    <img src="img/obra-blocos.webp" srcset="img/obra-blocos-640.webp 640w, img/obra-blocos.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="797" alt="Operários assentando blocos de concreto numa calçada, com as pilhas de blocos ao lado" loading="lazy">
+    <figcaption>Meio-fio, sarjeta e blocos de concreto: o que essas obras consomem.</figcaption>
+  </figure>
 </section>
 
-<!-- 2 · Cena: o contrato é assinado e vira uma linha da lista -->
-<section class="cena" id="cena" aria-label="Como um contrato vira um contato">
-  <div class="cena__palco">
-    <div class="doc" aria-hidden="true">
-      <p class="doc__topo">CONTRATO Nº 561/2026 · PREFEITURA DE ASCURRA/SC</p>
-      <p class="doc__titulo">Pavimentação com bloco retangular de concreto</p>
-      <div class="doc__linhas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="doc__campo"><b>Contratada:</b> Terraplenagem Poffo Ltda</p>
-      <p class="doc__campo"><b>Valor:</b> R$ 415.000,00</p>
-      <p class="doc__campo"><b>Consumo previsto:</b> 2.240 m² de bloco · 203 m de tubo</p>
-      <div class="doc__assinatura"><span>assinado em 28/10/2026</span></div>
-      <div class="carimbo">ASSINADO</div>
-    </div>
-    <div class="cena__textos">
-      <p class="cena__passo" data-passo="0"><span class="rotulo">1</span>Uma prefeitura publica o contrato no portal do governo.</p>
-      <p class="cena__passo" data-passo="1"><span class="rotulo">2</span>A construtora que ganhou precisa comprar material. Agora.</p>
-      <p class="cena__passo" data-passo="2"><span class="rotulo">3</span>A gente lê o contrato e manda pra você toda segunda, com o telefone da construtora.</p>
-    </div>
-    <div class="zap" aria-hidden="true">
-      <div class="zap__topo"><span class="zap__avatar">✓</span><div><b>Obra Assinada</b><small>segunda-feira, 7:00</small></div></div>
-      <div class="zap__msg">
-        <p><b>4 obras novas em SC</b> com bloco, tubo e meio-fio 👇</p>
-        <ul class="zap__lista">
-          <li><b>Ascurra/SC</b> · R$ 415 mil<br><small>2.240 m² de bloco · 203 m de tubo</small></li>
-          <li><b>Sangão/SC</b> · R$ 388 mil<br><small>2.245 m² de lajota sextavada</small></li>
-          <li><b>Itaiópolis/SC</b> · R$ 650 mil<br><small>2.368 m² de lajota · 628 m de meio-fio</small></li>
-          <li><b>Arroio do Silva/SC</b> · R$ 714 mil<br><small>bloco sextavado em 6 ruas</small></li>
-        </ul>
-        <p class="zap__rodape">Construtora, telefone e link do contrato na planilha 📎</p>
+<!-- One week of the list, as slips -->
+<section class="lista" id="lista" aria-labelledby="lista-t">
+  <img class="lista__fundo" src="img/obra-asfalto.webp" srcset="img/obra-asfalto-700.webp 700w, img/obra-asfalto.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Rolo compactador e operários numa obra de pavimentação de rua" loading="lazy">
+  <div class="lista__texto">
+    <h2 id="lista-t" data-r>Uma semana da lista</h2>
+    <p data-r>Quatro contratos reais de Santa Catarina, assinados entre 28/10 e 06/11/2026 e publicados no PNCP, o portal de contratações do governo.</p>
+    <p data-r>Juntos somam R$ 2,17 milhões. Três deles levam 6,8 mil m² de bloco e lajota, pra alguém vender.</p>
+  </div>
+  <ul class="tiras">
+    <li class="tira" data-r>
+      <p class="tira__topo"><b>Ascurra/SC</b><span>R$ 415.000,00</span></p>
+      <p class="tira__risco" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · ·</p>
+      <p>Pavimentação com bloco retangular de concreto, drenagem e sinalização.</p>
+      <p>Contratada: Terraplenagem Poffo Ltda</p>
+      <p>Usa: 2.240 m² de bloco, 203 m de tubo de concreto, 288 m de meio-fio</p>
+      <p>Assinado em 28/10/2026</p>
+      <p>Telefone: na planilha</p>
+      <p><a href="https://pncp.gov.br/app/contratos/83102772000161/2026/561" target="_blank" rel="noopener">Contrato no PNCP</a></p>
+    </li>
+    <li class="tira tira--b" data-r>
+      <p class="tira__topo"><b>Sangão/SC</b><span>R$ 387.870,22</span></p>
+      <p class="tira__risco" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · ·</p>
+      <p>Pavimentação de 4 ruas.</p>
+      <p>Contratada: RCCON Engenharia Ltda</p>
+      <p>Usa: 2.245 m² de lajota sextavada 25x25</p>
+      <p>Assinado em 05/11/2026</p>
+      <p>Telefone: na planilha</p>
+      <p><a href="https://pncp.gov.br/app/contratos/95780458000117/2026/1728" target="_blank" rel="noopener">Contrato no PNCP</a></p>
+    </li>
+    <li class="tira tira--c" data-r>
+      <p class="tira__topo"><b>Itaiópolis/SC</b><span>R$ 649.900,00</span></p>
+      <p class="tira__risco" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · ·</p>
+      <p>Pavimentação em via urbana.</p>
+      <p>Contratada: Santos Brasil Terraplanagem Ltda</p>
+      <p>Usa: 2.368 m² de lajota, 628 m de meio-fio, 291 m de tubo de concreto, 14 bocas de lobo</p>
+      <p>Assinado em 05/11/2026</p>
+      <p>Telefone: na planilha</p>
+      <p><a href="https://pncp.gov.br/app/contratos/83102517000119/2026/2439" target="_blank" rel="noopener">Contrato no PNCP</a></p>
+    </li>
+    <li class="tira tira--d" data-r>
+      <p class="tira__topo"><b>Balneário Arroio do Silva/SC</b><span>R$ 714.000,00</span></p>
+      <p class="tira__risco" aria-hidden="true">· · · · · · · · · · · · · · · · · · · · · · · · · · ·</p>
+      <p>Pavimentação com bloco sextavado em 6 ruas.</p>
+      <p>Contratada: LCA Pavimentações Ltda</p>
+      <p>Assinado em 06/11/2026</p>
+      <p>Telefone: na planilha</p>
+      <p><a href="https://pncp.gov.br/app/contratos/01605479000152/2026/673" target="_blank" rel="noopener">Contrato no PNCP</a></p>
+    </li>
+  </ul>
+  <p class="lista__nota"><span>Neste exemplo as quantidades foram lidas do orçamento de cada obra; na lista semanal vem o texto oficial do contrato e o link. O telefone é o da empresa, quando consta no cadastro público do CNPJ. Nada de dado pessoal.</span></p>
+</section>
+
+<!-- The week as an itinerary printed on a slip -->
+<section class="como" id="como" aria-labelledby="como-t">
+  <div class="como__texto">
+    <h2 id="como-t" data-r>Como funciona</h2>
+    <p data-r>Você diz o produto e o estado. A gente lê os contratos novos, separa os que citam o seu tipo de produto, junta o telefone do cadastro da construtora e entrega pronto pro vendedor ligar.</p>
+    <figure data-r>
+      <img src="img/obra-blocos.webp" srcset="img/obra-blocos-640.webp 640w, img/obra-blocos.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="797" alt="Assentamento de blocos de concreto numa calçada em obras" loading="lazy">
+      <figcaption>Assentamento de blocos de concreto em calçada.</figcaption>
+    </figure>
+  </div>
+  <div class="recibo" data-r>
+    <h3>Uma vez</h3>
+    <p class="linha"><span>Você escolhe o produto e o estado</span><i></i><span>SC, RS, PR, SP ou MG</span></p>
+    <p class="linha"><span>Amostra grátis do seu estado</span><i></i><span>sem cartão</span></p>
+    <h3>Durante a semana</h3>
+    <p class="linha"><span>Contratos novos do PNCP</span><i></i><span>lidos de hora em hora</span></p>
+    <p class="linha"><span>Obras privadas das notícias</span><i></i><span>com o link</span></p>
+    <p class="linha"><span>Só entra obra que cita o seu tipo de produto</span><i></i><span>filtro</span></p>
+    <h3>Segunda-feira</h3>
+    <p class="linha"><span>A lista chega no WhatsApp</span><i></i><span>de manhã</span></p>
+    <p class="linha"><span>Planilha com construtora, valor, objeto, telefone e link</span><i></i><span>anexa</span></p>
+    <p class="linha"><span>O seu vendedor liga cedo</span><i></i><span>no mesmo dia</span></p>
+    <p class="recibo__fim">O contrato acabou de ser assinado e a obra ainda vai começar. É a hora de oferecer.</p>
+  </div>
+</section>
+
+<!-- Real monthly volume: a total and the receipt that adds up to it -->
+<section class="volume" id="volume" aria-labelledby="volume-t">
+  <div class="volume__lado">
+    <div>
+      <h2 id="volume-t" data-r>Quantas obras por mês</h2>
+      <p data-r>Contagem real do PNCP nos últimos 30 dias, só contratos a partir de R$ 50 mil. Escolha o seu produto.</p>
+      <div class="abas" role="group" aria-label="Produto" data-r>
+        <button type="button" data-p="concreto" aria-pressed="true">Bloco, paver, meio-fio e tubo de concreto</button>
+        <button type="button" data-p="asfalto" aria-pressed="false">Asfalto e brita</button>
+        <button type="button" data-p="tubos" aria-pressed="false">Tubos e conexões</button>
+        <button type="button" data-p="predial" aria-pressed="false">Material de construção</button>
+        <button type="button" data-p="eletrica" aria-pressed="false">Material elétrico</button>
       </div>
     </div>
+    <div class="volume__total">
+      <p class="volume__n" id="vol-total">192</p>
+      <p id="vol-legenda">obras públicas de calçamento com bloco/paver, meio-fio e drenagem assinadas em 30 dias, nos 5 estados</p>
+    </div>
   </div>
-  <p class="cena__nota rotulo">Contratos reais, publicados no PNCP entre 28/10 e 06/11/2026. Neste exemplo as quantidades foram lidas do orçamento de cada obra; na lista semanal vem o texto oficial do contrato e o link.</p>
-</section>
-
-<!-- 3 · Números reais -->
-<section class="numeros" aria-label="Uma semana de exemplo">
-  <div class="numero"><b data-conta="4">0</b><span>obras com bloco, tubo ou meio-fio assinadas em SC em 9 dias</span></div>
-  <div class="numero"><b data-conta="2.17" data-prefixo="R$ " data-sufixo=" mi">0</b><span>em contratos só nessas 4 obras</span></div>
-  <div class="numero"><b data-conta="6.8" data-sufixo=" mil m²">0</b><span>de bloco e lajota em 3 dessas obras, pra alguém vender</span></div>
-</section>
-
-<!-- 4 · Como funciona -->
-<section class="como" id="como" aria-labelledby="como-titulo">
-  <h2 class="secao__titulo" id="como-titulo">Como funciona</h2>
-  <ol class="passos">
-    <li><b>Você escolhe o produto e o estado.</b><span>Bloco em SC, tubo no PR, asfalto em MG… o que a sua fábrica vende e onde ela entrega.</span></li>
-    <li><b>Toda segunda chega a lista.</b><span>No WhatsApp, com a planilha: obras públicas (construtora, valor, o que vai consumir, telefone e link do contrato) e obras privadas das notícias (empresa responsável e link). Só entra o que compra o seu produto.</span></li>
-    <li><b>O seu vendedor liga primeiro.</b><span>Quem ganhou a obra ainda está fechando fornecedor. É a hora de oferecer.</span></li>
-  </ol>
-</section>
-
-<!-- 5 · O que vem -->
-<section class="vem" aria-labelledby="vem-titulo">
-  <h2 class="secao__titulo" id="vem-titulo">O que vem em cada obra</h2>
-  <div class="tabela" role="table" aria-label="Exemplo de linha da lista">
-    <div class="tabela__linha tabela__cab" role="row"><span role="columnheader">Construtora</span><span role="columnheader">Obra em</span><span role="columnheader">Valor</span><span role="columnheader">A obra (contrato)</span><span role="columnheader">Telefone</span><span role="columnheader">Prova</span></div>
-    <div class="tabela__linha" role="row"><span role="cell">Santos Brasil Terraplanagem</span><span role="cell">Itaiópolis/SC</span><span role="cell">R$ 649.900</span><span role="cell">2.368 m² de lajota, 628 m de meio-fio, 291 m de tubo</span><span role="cell" class="borrado">(49) 9•••-••••</span><span role="cell"><a href="https://pncp.gov.br/app/contratos/83102517000119/2026/2439" target="_blank" rel="noopener">contrato ↗</a></span></div>
-    <div class="tabela__linha" role="row"><span role="cell">RCCON Construções</span><span role="cell">Sangão/SC</span><span role="cell">R$ 387.870</span><span role="cell">2.245 m² de lajota sextavada em 4 ruas</span><span role="cell" class="borrado">(48) 9•••-••••</span><span role="cell"><a href="https://pncp.gov.br/app/contratos/95780458000117/2026/1728" target="_blank" rel="noopener">contrato ↗</a></span></div>
+  <div class="recibo recibo--volume" data-r>
+    <h3 id="vol-produto">Bloco, paver, meio-fio e tubo de concreto</h3>
+    <div id="vol-linhas">
+      <p class="linha"><span>Santa Catarina</span><i></i><span>60</span></p>
+      <p class="linha"><span>Rio Grande do Sul</span><i></i><span>33</span></p>
+      <p class="linha"><span>Paraná</span><i></i><span>43</span></p>
+      <p class="linha"><span>São Paulo</span><i></i><span>18</span></p>
+      <p class="linha"><span>Minas Gerais</span><i></i><span>38</span></p>
+    </div>
+    <p class="recibo__fim"><span>Total em 30 dias</span><span id="vol-soma">192</span></p>
+    <p class="recibo__obs" id="vol-data">Contagem de 22/11/2026. Muda de semana para semana; somam-se as obras privadas das notícias (poucas, mas grandes). A amostra grátis mostra o volume real do seu estado antes de você pagar.</p>
   </div>
-  <p class="rotulo vem__nota">Telefone da empresa no cadastro público do CNPJ. Nada de dado pessoal. Neste exemplo as quantidades foram lidas do orçamento; na lista vem o objeto oficial do contrato.</p>
 </section>
 
-<!-- 6 · Planos -->
-<section class="planos" id="planos" aria-labelledby="planos-titulo">
-  <h2 class="secao__titulo" id="planos-titulo">Planos</h2>
-  <p class="planos__sub">Comece pela amostra grátis do seu estado. Depois, 7 dias grátis recebendo a lista nova. Só 1 fábrica por produto em cada estado: quem assina primeiro fica com a vaga.</p>
-  <div class="cartoes">
-    <article class="cartao">
+<!-- The price, printed on a ticket -->
+<section class="planos" id="planos" aria-labelledby="planos-t">
+  <div class="planos__cab">
+    <h2 id="planos-t" data-r>Planos</h2>
+    <p data-r>Comece pela amostra grátis do seu estado. Depois, 7 dias grátis recebendo a lista nova. Só 1 fábrica por produto em cada estado: quem assina primeiro fica com a vaga.</p>
+  </div>
+  <article class="bilhete" data-r>
+    <div class="bilhete__corpo">
       <h3>Essencial</h3>
-      <p class="preco"><b>R$ 797</b>/mês</p><p class="preco__semana">menos de R$ 200 por semana · 7 dias grátis</p>
       <ul>
         <li>1 produto em 1 estado, com exclusividade</li>
         <li id="vol-essencial">Obras públicas e privadas do seu estado, toda semana</li>
         <li>Lista toda segunda no WhatsApp</li>
         <li>Planilha com telefone e link do contrato</li>
       </ul>
-      <a class="pilula pilula--acento pilula--g" data-plano="essencial" href="#">Testar 7 dias grátis</a>
-    </article>
-    <article class="cartao cartao--destaque">
+    </div>
+    <div class="bilhete__canhoto">
+      <p class="bilhete__preco">R$ 797<small>por mês</small></p>
+      <p class="bilhete__obs">menos de R$ 200 por semana · 7 dias grátis</p>
+      <a class="botao" data-plano="essencial" data-off="Abre com o novo WhatsApp" href="#contato">Testar 7 dias grátis</a>
+    </div>
+  </article>
+  <article class="bilhete" data-r>
+    <div class="bilhete__corpo">
       <h3>Região</h3>
-      <p class="preco"><b>R$ 1.497</b>/mês</p><p class="preco__semana">menos de R$ 350 por semana · 7 dias grátis</p>
       <ul>
         <li>Até 3 produtos ou 3 estados, com exclusividade</li>
         <li id="vol-regiao">Junta estados vizinhos onde o volume é menor</li>
         <li>Lista toda segunda no WhatsApp</li>
         <li>Planilha com telefone e link do contrato</li>
       </ul>
-      <a class="pilula pilula--acento pilula--g" data-plano="regiao" href="#">Testar 7 dias grátis</a>
-    </article>
+    </div>
+    <div class="bilhete__canhoto">
+      <p class="bilhete__preco">R$ 1.497<small>por mês</small></p>
+      <p class="bilhete__obs">menos de R$ 350 por semana · 7 dias grátis</p>
+      <a class="botao" data-plano="regiao" data-off="Abre com o novo WhatsApp" href="#contato">Testar 7 dias grátis</a>
+    </div>
+  </article>
+  <p class="planos__nota" data-r>Pagamento pelo Mercado Pago. O cartão só é cobrado depois dos 7 dias grátis; cancelando antes, não paga nada. Depois, cobrança mensal, e você cancela quando quiser. Pix ou boleto se combina pelo WhatsApp. Tudo isso está nos <a href="termos.html">termos</a>.</p>
+</section>
+
+<!-- The slots, as one printed sheet -->
+<section class="vagas" id="vagas" aria-labelledby="vagas-t">
+  <div class="vagas__lado">
+    <h2 id="vagas-t" data-r>Vagas por estado</h2>
+    <p id="vagas-resumo" data-r>Uma fábrica por produto em cada estado. O quadro mostra a situação real e muda sozinho a cada assinatura.</p>
+    <p class="vagas__data" id="vagas-data" data-r></p>
   </div>
-  <p class="rotulo planos__nota">Pagamento seguro pelo Mercado Pago. O cartão só é cobrado depois dos 7 dias grátis; cancelando antes, não paga nada. Depois, cobrança mensal. Prefere Pix ou boleto? <a data-wa="Oi! Quero assinar a Obra Assinada pagando no Pix." href="#">Chama no WhatsApp</a>.</p>
+  <div class="folha" data-r>
+    <p class="folha__nome">Quadro de vagas</p>
+    <div id="vagas-grade">
+      <noscript><p>O quadro de vagas aparece com o JavaScript ligado.</p></noscript>
+    </div>
+  </div>
 </section>
 
-<!-- 6b · Vagas (real status, from vagas.js) -->
-<section class="vagas" id="vagas" aria-labelledby="vagas-titulo">
-  <h2 class="secao__titulo" id="vagas-titulo">Vagas por estado</h2>
-  <p class="planos__sub">Uma fábrica por produto em cada estado. Este quadro mostra a situação real e muda sozinho a cada assinatura.</p>
-  <div class="vagas__grade" id="vagas-grade"></div>
-  <p class="rotulo" id="vagas-data"></p>
+<!-- Questions, filed like index cards -->
+<section class="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t" data-r>Perguntas</h2>
+  <div class="fichas">
+    <details name="faq" open><summary><span class="aba">Fonte</span>De onde vêm as obras?</summary><p>As públicas vêm do PNCP, o Portal Nacional de Contratações Públicas, onde prefeituras, estados e órgãos federais publicam por lei os contratos assinados. As privadas vêm de notícias da semana (loteamentos, condomínios, galpões, hotéis). Toda obra tem o link de onde saiu.</p></details>
+    <details name="faq"><summary><span class="aba">Dado público</span>Esses dados são públicos. Por que eu pagaria?</summary><p>São públicos, sim: é por isso que cada linha vem com o link oficial. O que você paga é o trabalho. Toda semana a gente lê os contratos novos do seu estado, separa os que citam o seu tipo de produto, junta o telefone do cadastro da construtora e entrega pronto pro vendedor ligar na segunda. E só uma fábrica por produto no estado recebe.</p></details>
+    <details name="faq"><summary><span class="aba">Fornecedor</span>Se o contrato já foi assinado, a construtora já não tem fornecedor?</summary><p>Algumas têm, outras não, e a gente não promete o contrário. O que a lista dá é a hora: o contrato acabou de ser assinado e a obra ainda vai começar. A amostra grátis serve pra isso: ligue pra 3 construtoras dela e veja você mesmo antes de pagar qualquer coisa.</p></details>
+    <details name="faq"><summary><span class="aba">Exclusividade</span>O que é a exclusividade?</summary><p>Cada produto em cada estado tem uma fábrica só. Se você fica com bloco em SC, nenhuma outra fábrica recebe a lista de bloco de SC enquanto você for assinante (inclusive durante os 7 dias grátis).</p></details>
+    <details name="faq"><summary><span class="aba">Vendedor</span>Já tenho vendedor. Pra que eu preciso disso?</summary><p>A lista é pra ele. Em vez de procurar obra, ele liga direto pra construtora que acabou de assinar o contrato, com o telefone e o link na mão.</p></details>
+    <details name="faq"><summary><span class="aba">Venda</span>Vocês garantem que eu vou vender?</summary><p>Não. O que a gente entrega é a prova: cada obra pública vem com o link do contrato no portal do governo, e cada obra privada com o link da notícia. Fechar a venda é com o seu time.</p></details>
+    <details name="faq"><summary><span class="aba">Semana vazia</span>E se numa semana não tiver obra no meu estado?</summary><p>A gente avisa do mesmo jeito. Por isso a amostra grátis vem antes: você vê o volume real do seu estado antes de pagar qualquer coisa.</p></details>
+    <details name="faq"><summary><span class="aba">7 dias</span>Como funcionam os 7 dias grátis e o cancelamento?</summary><p>Você cadastra o cartão no Mercado Pago e recebe a lista nova da semana. A primeira cobrança só acontece no 8º dia; cancelando antes, não paga nada. Depois, cancela quando quiser: manda "cancelar" no WhatsApp ou cancela no Mercado Pago. Nos 7 dias depois da primeira cobrança você ainda pode pedir o dinheiro de volta (Código de Defesa do Consumidor).</p></details>
+    <details name="faq"><summary><span class="aba">Cartão</span>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você e a lista chega na segunda. Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p></details>
+    <details name="faq"><summary><span class="aba">Alto padrão</span>Sua fábrica vende para hotel, resort ou condomínio de luxo?</summary><p>Banheira de hidromassagem, piscina, spa, elevador, louças de alto padrão: quem compra isso é obra privada, não pública. Para esses casos a gente monta uma lista mensal de hotéis, resorts e condomínios de alto padrão em obra, com a empresa responsável e o link da notícia, e avisa quando surge um novo. <a data-wa="Oi! Minha fábrica vende para obras de alto padrão. Quero saber da lista." href="#contato">Fale com a gente</a>.</p></details>
+  </div>
 </section>
 
-<!-- 7 · Perguntas -->
-<section class="faq" aria-labelledby="faq-titulo">
-  <h2 class="secao__titulo" id="faq-titulo">Perguntas</h2>
-  <details><summary>De onde vêm as obras?</summary><p>As públicas vêm do PNCP, o Portal Nacional de Contratações Públicas, onde prefeituras, estados e órgãos federais publicam por lei os contratos assinados. As privadas vêm de notícias da semana (loteamentos, condomínios, galpões, hotéis…). Toda obra tem o link de onde saiu.</p></details>
-  <details><summary>Quantas obras vêm por mês?</summary><p id="vol-texto">Depende do estado e do produto, e muda de semana para semana. A amostra grátis mostra o volume real do seu estado antes de você pagar.</p></details>
-  <details><summary>O que é a exclusividade?</summary><p>Cada produto em cada estado tem uma fábrica só. Se você fica com bloco em SC, nenhuma outra fábrica recebe a lista de bloco de SC enquanto você for assinante (inclusive durante os 7 dias grátis).</p></details>
-  <details><summary>Já tenho vendedor. Pra que eu preciso disso?</summary><p>A lista é pra ele. Em vez de procurar obra, ele liga direto pra construtora que acabou de ganhar o contrato e ainda está fechando fornecedor.</p></details>
-  <details><summary>Vocês garantem que eu vou vender?</summary><p>Não. A gente garante que a obra existe, foi contratada e que o link prova isso. Fechar a venda é com o seu time.</p></details>
-  <details><summary>E se numa semana não tiver obra no meu estado?</summary><p>A gente avisa do mesmo jeito. Por isso a amostra grátis vem antes: você vê o volume real do seu estado antes de pagar qualquer coisa.</p></details>
-  <details><summary>Como funcionam os 7 dias grátis e o cancelamento?</summary><p>Você cadastra o cartão no Mercado Pago e recebe a lista nova da semana. A primeira cobrança só acontece no 8º dia; cancelando antes, não paga nada. Depois, cancela quando quiser: manda "cancelar" no WhatsApp ou cancela no Mercado Pago. Nos 7 dias depois da primeira cobrança você ainda pode pedir o dinheiro de volta (Código de Defesa do Consumidor).</p></details>
-  <details><summary>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você e a lista chega na segunda.</p></details>
-</section>
-
-<!-- 7b · Alto padrão -->
-<section class="faq" aria-label="Alto padrão">
-  <details><summary>Sua fábrica vende para hotel, resort ou condomínio de luxo?</summary><p>Banheira de hidromassagem, piscina, spa, elevador, louças de alto padrão: quem compra isso é obra privada, não pública. Para esses casos a gente monta uma lista mensal de hotéis, resorts e condomínios de alto padrão em obra, com a empresa responsável e o link da notícia, e avisa quando surge um novo. <a data-wa="Oi! Minha fábrica vende para obras de alto padrão. Quero saber da lista." href="#">Fale com a gente</a>.</p></details>
-</section>
-
-<!-- 8 · Fim -->
-<section class="fim" aria-labelledby="fim-titulo">
-  <h2 class="fim__titulo" id="fim-titulo">Ligue pra obra<br>antes do<br><span>seu concorrente.</span></h2>
-  <p class="fim__sub">Peça a amostra: obras reais do seu estado, grátis e sem cartão.</p>
-  <a class="pilula pilula--acento pilula--g" data-wa="Oi! Quero a amostra grátis do meu estado." href="#">Quero a amostra grátis</a>
+<!-- The reply card -->
+<section class="resposta" aria-labelledby="resposta-t">
+  <h2 class="resposta__frase" id="resposta-t" data-r>Ligue pra obra antes do seu concorrente.</h2>
+  <div class="resposta__cartao" data-r>
+    <h3>Peça a amostra</h3>
+    <p>Diga o produto e o estado e receba obras reais, com o link de cada contrato. Grátis e sem cartão.</p>
+    <a class="botao botao--largo" id="pedir" data-wa="Oi! Quero a amostra grátis. Produto: ___ / Estado: ___ / Empresa: ___" data-off="Pedido de amostra reabre em breve" href="#contato">Quero a amostra do meu estado</a>
+  </div>
 </section>
 
 </main>
 
-<footer class="rodape">
-  <p class="rodape__marca">Obra Assinada</p>
-  <p>WhatsApp <a data-wa="Oi! Vim pelo site da Obra Assinada." href="#">(35) 92005-9158</a> · <a href="termos.html">Termos, cancelamento e privacidade</a></p>
-  <p class="rotulo">Dados de contratos públicos (PNCP) e de cadastro público de empresas (CNPJ). Este site não usa cookies nem rastreamento.</p>
+<!-- The back of the card -->
+<footer class="verso" id="contato">
+  <div class="verso__cartao">
+    <div class="verso__msg">
+      <p class="verso__ola">Até segunda.</p>
+      <p>Obra Assinada: a lista semanal de obras que acabaram de assinar contrato, para fábricas de material de construção.</p>
+      <p>Dados de contratos públicos (PNCP) e de cadastro público de empresas (CNPJ). Este site não usa cookies nem rastreamento, e as fontes de texto ficam hospedadas aqui mesmo.</p>
+    </div>
+    <div class="verso__end">
+      <img class="selo" src="img/obra-sarjeta.webp" width="360" height="270" alt="Meio-fio recém-assentado numa curva de rua em obras" loading="lazy">
+      <p id="contato-zap"><noscript>Contato pelo WhatsApp da Obra Assinada (o número aparece com o JavaScript ligado).</noscript></p>
+      <p><a href="termos.html">Termos, cancelamento e privacidade</a></p>
+      <p><a href="https://pncp.gov.br/" target="_blank" rel="noopener">PNCP, o portal dos contratos</a></p>
+      <p><a href="#inicio">Voltar ao começo</a></p>
+    </div>
+    <p class="verso__imprenta">Fotos: "Obras de meio-fio e sarjeta do Residencial Bouganville" (duas), de Geraldo Wagner Olive… (nome como está registrado no Wikimedia Commons), <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; "Renovation d'un trottoir à Casablanca en décembre 2022", de Bertrand Soubeyrand, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; pavimentação da Avenida José Silva Melo, ASCOM Prefeitura de Votuporanga, domínio público. Todas via Wikimedia Commons; nenhuma é de obra da lista nem de cliente. Fonte STIX Two Text (SIL OFL).</p>
+  </div>
 </footer>
 
 <script src="config.js"></script>
 <script src="vagas.js"></script>
 <script src="volumes.js"></script>
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="vendor/lenis.min.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
