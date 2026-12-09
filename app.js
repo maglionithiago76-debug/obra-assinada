@@ -43,6 +43,11 @@
     const id = new URLSearchParams(location.search).get("preapproval_id") || "";
     if (zap) obrigado.href = wa(`Oi! Acabei de assinar a Obra Assinada${id ? ` (assinatura ${id})` : ""}. Produto: ___ / Estado: ___ / Empresa: ___`);
     else { obrigado.hidden = true; const s = byId("sem-zap"); if (s) s.hidden = false; }
+    // e-mail fallback (works without WhatsApp): the words "Obra Assinada" route the message to this business and
+    // the subscription id lets the reply agent link the slot (obra.py link <id> mail:<addr> <produto> <UF>)
+    const mail = byId("mail");
+    if (mail) mail.href = "mailto:obraassinada.contato@outlook.com?subject=" + encodeURIComponent(`Assinatura Obra Assinada${id ? " " + id : ""}`)
+      + "&body=" + encodeURIComponent(`Obra Assinada${id ? ` (assinatura ${id})` : ""} - Produto: ___ / Estado: ___ / Empresa: ___`);
   }
 
   const UF = { SC: "Santa Catarina", RS: "Rio Grande do Sul", PR: "Paraná", SP: "São Paulo", MG: "Minas Gerais" };
