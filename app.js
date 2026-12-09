@@ -83,7 +83,9 @@
       });
       byId("vol-total").textContent = byId("vol-soma").textContent = String(soma);
       byId("vol-produto").textContent = NOME[prod];
-      byId("vol-legenda").textContent = `${OBRAS[prod]} assinadas em 30 dias, nos 5 estados`;
+      byId("vol-legenda").textContent = (VOL.cita || []).includes(prod)
+        ? `obras públicas que citam ${NOME[prod].toLowerCase().replace(" e ", " ou ")} no contrato, publicadas em 30 dias, nos 5 estados`
+        : `${OBRAS[prod]} assinadas em 30 dias, nos 5 estados`;
       byId("vol-data").textContent = `Contagem de ${VOL.atualizado}, contratos a partir de R$ ${VOL.min.toLocaleString("pt-BR")}. Muda de semana para semana; somam-se as obras privadas das notícias (poucas, mas grandes). Toque num estado para pedir a amostra dele.`;
       all(".abas button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.p === prod)));
       if (pedir) {
