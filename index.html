@@ -47,9 +47,9 @@
     <div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="capa__corpo">
       <h1 id="capa-t"><span>A obra assinou o contrato.</span> <span>Agora ela compra.</span></h1>
-      <p class="capa__sub">Toda segunda, no seu WhatsApp: as obras de SC, RS, PR, SP e MG que acabaram de assinar contrato e usam o que a sua fábrica faz. Cada uma com a construtora, o telefone do cadastro e o link oficial do contrato.</p>
+      <p class="capa__sub">Toda segunda, no seu WhatsApp: as obras de SC, RS, PR, SP e MG que acabaram de assinar contrato e usam o que a sua fábrica faz, as mais perto da fábrica primeiro. Cada uma com a construtora, o telefone do cadastro e o link oficial do contrato.</p>
       <p><a class="botao" data-wa="Oi! Quero a amostra grátis. Produto: ___ / Estado: ___ / Empresa: ___" data-off="Pedido de amostra reabre em breve" href="#contato">Quero a amostra do meu estado</a></p>
-      <p class="capa__nota">Amostra grátis, sem cartão: obras reais do seu estado, assinadas entre 15 e 45 dias atrás, cada uma com o link do contrato. As mais novas ficam com quem tem a vaga.</p>
+      <p class="capa__nota">Amostra grátis, sem cartão: obras reais do seu estado, com contrato publicado entre 15 e 45 dias atrás, cada uma com o link oficial. As mais novas ficam com quem tem a vaga.</p>
     </div>
     <div class="capa__pe"><p>Para fábricas de bloco, paver, meio-fio, tubo, asfalto, material elétrico e material de construção. Só 1 fábrica por produto em cada estado.</p><p class="carimbo" aria-hidden="true">Assinado</p></div>
   </div>
@@ -209,7 +209,24 @@
       <a class="botao" data-plano="regiao" data-off="Abre com o novo WhatsApp" href="#contato">Testar 7 dias grátis</a>
     </div>
   </article>
-  <p class="planos__nota" data-r>Pagamento no cartão, pelo Mercado Pago. O cartão só é cobrado depois dos 7 dias grátis; cancelando antes, não paga nada. Depois, cobrança mensal, e você cancela quando quiser. Tudo isso está nos <a href="termos.html">termos</a>.</p>
+  <!-- One-off list: shown only while it is really sold (config.js avulsa > 0, written by `obra.py switch on avulsa`) -->
+  <article class="bilhete" data-avulsa hidden>
+    <div class="bilhete__corpo">
+      <h3>Lista avulsa</h3>
+      <ul>
+        <li>As obras do seu produto e estado com contrato publicado nos últimos 14 dias</li>
+        <li>Uma vez só, sem assinatura</li>
+        <li>Sem exclusividade: não reserva a vaga do estado</li>
+        <li>Planilha com telefone e link do contrato</li>
+      </ul>
+    </div>
+    <div class="bilhete__canhoto">
+      <p class="bilhete__preco"><span data-avulsa-preco>R$ 197</span><small>uma vez</small></p>
+      <p class="bilhete__obs">Pix pelo Mercado Pago · planilha em cerca de 1 hora</p>
+      <a class="botao" data-wa="Oi! Quero a lista avulsa. Produto: ___ / Estado: ___ / Cidade da fábrica: ___" data-off="Abre com o novo WhatsApp" href="#contato">Pedir a lista avulsa</a>
+    </div>
+  </article>
+  <p class="planos__nota" data-r>Assinatura no cartão, pelo Mercado Pago. O cartão só é cobrado depois dos 7 dias grátis; cancelando antes, não paga nada. Depois, cobrança mensal, e você cancela quando quiser.<span data-avulsa hidden> A lista avulsa é paga por Pix, uma vez só.</span> Tudo isso está nos <a href="termos.html">termos</a>.</p>
 </section>
 
 <!-- The slots, as one printed sheet -->
@@ -232,6 +249,7 @@
   <h2 id="faq-t" data-r>Perguntas</h2>
   <div class="fichas">
     <details name="faq" open><summary><span class="aba">Fonte</span>De onde vêm as obras?</summary><p>As públicas vêm do PNCP, o Portal Nacional de Contratações Públicas, onde prefeituras, estados e órgãos federais publicam por lei os contratos assinados. As privadas vêm de notícias da semana (loteamentos, condomínios, galpões, hotéis). Toda obra tem o link de onde saiu.</p></details>
+    <details name="faq"><summary><span class="aba">Quem faz</span>Quem está por trás da Obra Assinada?</summary><p>O Thiago. Trabalho sozinho e uso inteligência artificial pra ler os contratos novos e montar as listas. Você não precisa confiar em mim: a amostra grátis vem antes, e cada obra tem o link oficial pra você conferir. O pagamento é só pelo Mercado Pago.</p></details>
     <details name="faq"><summary><span class="aba">Dado público</span>Esses dados são públicos. Por que eu pagaria?</summary><p>São públicos, sim: é por isso que cada linha vem com o link oficial. O que você paga é o trabalho. Toda semana a gente lê os contratos novos do seu estado, separa os que citam o seu tipo de produto, junta o telefone do cadastro da construtora e entrega pronto pro vendedor ligar na segunda. E só uma fábrica por produto no estado recebe.</p></details>
     <details name="faq"><summary><span class="aba">Fornecedor</span>Se o contrato já foi assinado, a construtora já não tem fornecedor?</summary><p>Algumas têm, outras não, e a gente não promete o contrário. O que a lista dá é a hora: o contrato acabou de ser assinado e a obra ainda vai começar. A amostra grátis serve pra isso: ligue pra 3 construtoras dela e veja você mesmo antes de pagar qualquer coisa.</p></details>
     <details name="faq"><summary><span class="aba">Exclusividade</span>O que é a exclusividade?</summary><p>Cada produto em cada estado tem uma fábrica só. Se você fica com bloco em SC, nenhuma outra fábrica recebe a lista de bloco de SC enquanto você for assinante (inclusive durante os 7 dias grátis).</p></details>
@@ -239,7 +257,8 @@
     <details name="faq"><summary><span class="aba">Venda</span>Vocês garantem que eu vou vender?</summary><p>Não. O que a gente entrega é a prova: cada obra pública vem com o link do contrato no portal do governo, e cada obra privada com o link da notícia. Fechar a venda é com o seu time.</p></details>
     <details name="faq"><summary><span class="aba">Semana vazia</span>E se numa semana não tiver obra no meu estado?</summary><p>A gente avisa do mesmo jeito. Por isso a amostra grátis vem antes: você vê o volume real do seu estado antes de pagar qualquer coisa.</p></details>
     <details name="faq"><summary><span class="aba">7 dias</span>Como funcionam os 7 dias grátis e o cancelamento?</summary><p>Você cadastra o cartão no Mercado Pago e recebe a lista nova da semana. A primeira cobrança só acontece no 8º dia; cancelando antes, não paga nada. Depois, cancela quando quiser: manda "cancelar" no WhatsApp ou cancela no Mercado Pago. Nos 7 dias depois da primeira cobrança você ainda pode pedir o dinheiro de volta (Código de Defesa do Consumidor).</p></details>
-    <details name="faq"><summary><span class="aba">Cartão</span>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você e a lista chega na segunda. Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p></details>
+    <details name="faq"><summary><span class="aba">Cartão</span>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você, a primeira lista (obras dos últimos 7 dias) sai assim que a vaga é reservada e as próximas chegam toda segunda. Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p></details>
+    <details name="faq"><summary><span class="aba">Pagamento</span>Dá pra pagar por Pix ou boleto?</summary><p><span data-sem-avulsa>Por enquanto não: a assinatura é só no cartão, pelo Mercado Pago. É o cartão que permite os 7 dias grátis sem cobrar nada antes.</span><span data-avulsa hidden>A assinatura é só no cartão, pelo Mercado Pago: é o cartão que permite os 7 dias grátis sem cobrar nada antes. Por Pix dá pra comprar a lista avulsa: as obras dos últimos 14 dias, uma vez, por <span data-avulsa-preco>R$ 197</span>, sem assinatura e sem exclusividade.</span></p></details>
     <details name="faq"><summary><span class="aba">Alto padrão</span>Sua fábrica vende para hotel, resort ou condomínio de luxo?</summary><p>Banheira de hidromassagem, piscina, spa, elevador, louças de alto padrão: quem compra isso é obra privada, não pública. Para esses casos a gente monta uma lista mensal de hotéis, resorts e condomínios de alto padrão em obra, com a empresa responsável e o link da notícia, e avisa quando surge um novo. <a data-wa="Oi! Minha fábrica vende para obras de alto padrão. Quero saber da lista." href="#contato">Fale com a gente</a>.</p></details>
   </div>
 </section>
