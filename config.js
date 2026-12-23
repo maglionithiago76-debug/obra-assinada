@@ -2,7 +2,7 @@
 // avulsa: price of the one-off list (obra.py switch on|off avulsa writes it; 0 = not sold, hidden).
 window.OA = {
   whatsapp: "5535984150274",
-  avulsa: 0,
+  avulsa: 197,
   planos: {
     essencial: "https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=42831db895d54301a280703fc60432ad",
     regiao: "https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=d5e23ede10aa4361b4563492eba5dfe1",
