@@ -105,7 +105,7 @@
     all(".abas button").forEach((b) => b.addEventListener("click", () => { prod = b.dataset.p; mostra(); }));
     mostra();
     const todos = Object.keys(m).filter((k) => k.startsWith("concreto-")).map((k) => m[k]), lo = Math.min(...todos), hi = Math.max(...todos);
-    const e = byId("vol-essencial"); if (e) e.textContent = `Bloco e paver: de ${lo} a ${hi} obras públicas por mês em cada estado, + privadas`;
+    const e = byId("vol-essencial"); if (e) e.textContent = `Bloco, paver, meio-fio e tubo: de ${lo} a ${hi} obras públicas por mês em cada estado, + privadas`;
     const r = byId("vol-regiao"); if (r) r.textContent = `Ex.: bloco/paver em SC + RS + PR: ${m["concreto-SC"] + m["concreto-RS"] + m["concreto-PR"]} obras públicas no último mês, + privadas`;
   }
 
