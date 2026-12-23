@@ -35,7 +35,7 @@
     <a href="#como">Como funciona</a>
     <a href="#volume">Volume</a>
     <a href="#planos">Planos</a>
-    <a href="#vagas">Vagas</a>
+    <a href="#vagas" id="nav-vagas" hidden>Vagas</a>
   </nav>
 </header>
 
@@ -46,12 +46,12 @@
   <div class="capa__cartao">
     <div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="capa__corpo">
-      <h1 id="capa-t"><span>A obra assinou o contrato.</span> <span>Agora ela compra.</span></h1>
+      <h1 id="capa-t"><span>Obra pública com paver e meio-fio perto da sua fábrica.</span> <span>E quem ganhou.</span></h1>
       <p class="capa__sub">Toda segunda, no seu WhatsApp: as obras de SC, RS, PR, SP e MG que acabaram de assinar contrato e usam o que a sua fábrica faz, as mais perto da fábrica primeiro. Cada uma com a construtora, o telefone do cadastro e o link oficial do contrato.</p>
       <p><a class="botao" data-wa="Oi! Quero a amostra grátis. Produto: ___ / Estado: ___ / Empresa: ___" data-off="Pedido de amostra reabre em breve" href="#contato">Quero a amostra do meu estado</a></p>
-      <p class="capa__nota">Amostra grátis, sem cartão: as 3 obras que mais combinam com a sua fábrica, com contrato publicado entre 15 e 45 dias atrás, cada uma com o link oficial. As mais novas ficam com quem tem a vaga.</p>
+      <p class="capa__nota">Amostra grátis, sem cartão: as 3 obras que mais combinam com a sua fábrica, com contrato publicado entre 15 e 45 dias atrás, cada uma com o link oficial. As mais novas vão pra quem assina ou compra a lista.</p>
     </div>
-    <div class="capa__pe"><p>Para fábricas de bloco, paver, meio-fio, tubo, asfalto, material elétrico e material de construção. Só 1 fábrica por produto em cada estado.</p><p class="carimbo" aria-hidden="true">Assinado</p></div>
+    <div class="capa__pe"><p>Para fábricas de bloco, paver, meio-fio e tubo de concreto. Na assinatura, só 1 fábrica por produto em cada estado.</p><p class="carimbo" aria-hidden="true">Assinado</p></div>
   </div>
   <figure class="capa__foto">
     <img class="on" src="img/obra-meio-fio.webp" srcset="img/obra-meio-fio-640.webp 640w, img/obra-meio-fio.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="900" alt="Obra de meio-fio e sarjeta numa rua ainda sem calçamento, com a linha de formas no centro" fetchpriority="high">
@@ -64,7 +64,7 @@
 <section class="lista" id="lista" aria-labelledby="lista-t">
   <img class="lista__fundo" src="img/obra-asfalto.webp" srcset="img/obra-asfalto-700.webp 700w, img/obra-asfalto.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Rolo compactador e operários numa obra de pavimentação de rua" loading="lazy">
   <div class="lista__texto">
-    <h2 id="lista-t" data-r>Uma semana da lista</h2>
+    <h2 id="lista-t" data-r>Exemplo: uma semana da lista, em novembro</h2>
     <p data-r>Quatro contratos reais de Santa Catarina, assinados entre 28/10 e 06/11/2026 e publicados no PNCP, o portal de contratações do governo.</p>
     <p data-r>Juntos somam R$ 2,17 milhões. Três deles levam 6,8 mil m² de bloco e lajota, pra alguém vender.</p>
   </div>
@@ -153,21 +153,21 @@
       </div>
     </div>
     <div class="volume__total">
-      <p class="volume__n" id="vol-total">192</p>
-      <p id="vol-legenda">obras públicas de calçamento com bloco/paver, meio-fio e drenagem assinadas em 30 dias, nos 5 estados</p>
+      <p class="volume__n" id="vol-total">98</p>
+      <p id="vol-legenda">obras públicas que citam bloco, paver, meio-fio ou tubo de concreto no contrato, publicadas em 30 dias, nos 5 estados</p>
     </div>
   </div>
   <div class="recibo recibo--volume" data-r>
     <h3 id="vol-produto">Bloco, paver, meio-fio e tubo de concreto</h3>
     <div id="vol-linhas">
-      <p class="linha"><span>Santa Catarina</span><i></i><span>60</span></p>
-      <p class="linha"><span>Rio Grande do Sul</span><i></i><span>33</span></p>
-      <p class="linha"><span>Paraná</span><i></i><span>43</span></p>
-      <p class="linha"><span>São Paulo</span><i></i><span>18</span></p>
-      <p class="linha"><span>Minas Gerais</span><i></i><span>38</span></p>
+      <p class="linha"><span>Santa Catarina</span><i></i><span>27</span></p>
+      <p class="linha"><span>Rio Grande do Sul</span><i></i><span>13</span></p>
+      <p class="linha"><span>Paraná</span><i></i><span>24</span></p>
+      <p class="linha"><span>São Paulo</span><i></i><span>11</span></p>
+      <p class="linha"><span>Minas Gerais</span><i></i><span>23</span></p>
     </div>
-    <p class="recibo__fim"><span>Total em 30 dias</span><span id="vol-soma">192</span></p>
-    <p class="recibo__obs" id="vol-data">Contagem de 22/11/2026. Muda de semana para semana; somam-se as obras privadas das notícias (poucas, mas grandes). A amostra grátis mostra o volume real do seu estado antes de você pagar.</p>
+    <p class="recibo__fim"><span>Total em 30 dias</span><span id="vol-soma">98</span></p>
+    <p class="recibo__obs" id="vol-data">Contagem de 20/12/2026. Muda de semana para semana; somam-se as obras privadas das notícias (poucas, mas grandes). A amostra grátis mostra o volume real do seu estado antes de você pagar.</p>
   </div>
 </section>
 
@@ -230,7 +230,7 @@
 </section>
 
 <!-- The slots, as one printed sheet -->
-<section class="vagas" id="vagas" aria-labelledby="vagas-t">
+<section class="vagas" id="vagas" aria-labelledby="vagas-t" hidden>
   <div class="vagas__lado">
     <h2 id="vagas-t" data-r>Vagas por estado</h2>
     <p id="vagas-resumo" data-r>Uma fábrica por produto em cada estado. O quadro mostra a situação real e muda sozinho a cada assinatura.</p>
@@ -257,8 +257,8 @@
     <details name="faq"><summary><span class="aba">Venda</span>Vocês garantem que eu vou vender?</summary><p>Não. O que a gente entrega é a prova: cada obra pública vem com o link do contrato no portal do governo, e cada obra privada com o link da notícia. Fechar a venda é com o seu time.</p></details>
     <details name="faq"><summary><span class="aba">Semana vazia</span>E se numa semana não tiver obra no meu estado?</summary><p>A gente avisa do mesmo jeito. Por isso a amostra grátis vem antes: você vê o volume real do seu estado antes de pagar qualquer coisa.</p></details>
     <details name="faq"><summary><span class="aba">7 dias</span>Como funcionam os 7 dias grátis e o cancelamento?</summary><p>Você cadastra o cartão no Mercado Pago e recebe a lista nova da semana. A primeira cobrança só acontece no 8º dia; cancelando antes, não paga nada. Depois, cancela quando quiser: manda "cancelar" no WhatsApp ou cancela no Mercado Pago. Nos 7 dias depois da primeira cobrança você ainda pode pedir o dinheiro de volta (Código de Defesa do Consumidor).</p></details>
-    <details name="faq"><summary><span class="aba">Cartão</span>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você, a primeira lista (obras dos últimos 7 dias) sai assim que a vaga é reservada e as próximas chegam toda segunda. Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p></details>
-    <details name="faq"><summary><span class="aba">Pagamento</span>Dá pra pagar por Pix ou boleto?</summary><p><span data-sem-avulsa>Por enquanto não: a assinatura é só no cartão, pelo Mercado Pago. É o cartão que permite os 7 dias grátis sem cobrar nada antes.</span><span data-avulsa hidden>A assinatura é só no cartão, pelo Mercado Pago: é o cartão que permite os 7 dias grátis sem cobrar nada antes. Por Pix dá pra comprar a lista avulsa: as obras dos últimos 14 dias, uma vez, por <span data-avulsa-preco>R$ 197</span>, sem assinatura e sem exclusividade.</span></p></details>
+    <details name="faq"><summary><span class="aba">Cartão</span>Depois de cadastrar o cartão, o que acontece?</summary><p>Você cai numa página que abre o nosso WhatsApp. Diz o produto e o estado: a vaga fica reservada pra você, a primeira lista (obras dos últimos 30 dias) sai assim que a vaga é reservada e as próximas chegam toda segunda. Se você não mandar em 6 dias, a gente cancela antes da 1ª cobrança: você não paga por lista que não recebeu.</p></details>
+    <details name="faq"><summary><span class="aba">Pagamento</span>Dá pra pagar por Pix ou boleto?</summary><p><span data-sem-avulsa>Por enquanto não: a assinatura é só no cartão, pelo Mercado Pago. É o cartão que permite os 7 dias grátis sem cobrar nada antes.</span><span data-avulsa hidden>A assinatura é só no cartão, pelo Mercado Pago: é o cartão que permite os 7 dias grátis sem cobrar nada antes. Por Pix dá pra comprar a lista avulsa: as obras dos últimos 30 dias, uma vez, por <span data-avulsa-preco>R$ 197</span>, sem assinatura e sem exclusividade.</span></p></details>
     <details name="faq"><summary><span class="aba">Alto padrão</span>Sua fábrica vende para hotel, resort ou condomínio de luxo?</summary><p>Banheira de hidromassagem, piscina, spa, elevador, louças de alto padrão: quem compra isso é obra privada, não pública. Para esses casos a gente monta uma lista mensal de hotéis, resorts e condomínios de alto padrão em obra, com a empresa responsável e o link da notícia, e avisa quando surge um novo. <a data-wa="Oi! Minha fábrica vende para obras de alto padrão. Quero saber da lista." href="#contato">Fale com a gente</a>.</p></details>
   </div>
 </section>

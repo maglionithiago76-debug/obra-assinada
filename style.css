@@ -76,7 +76,7 @@ section { margin-top: var(--gap); padding: 0 var(--m); }
 .faixa i:nth-child(odd) { background: var(--ink); }
 .capa__corpo { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: clamp(24px, 4vw, 56px); }
 .capa h1 { font-size: var(--mid); }
-.capa h1 span { display: block; white-space: nowrap; }
+.capa h1 span { display: block; }
 .carimbo { flex: none; padding: 8px 18px 6px; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: var(--body); letter-spacing: 0.06em; text-transform: uppercase; transform: rotate(-4deg); }
 .capa__sub { max-width: 46ch; }
 .capa__nota { font-size: 1rem; color: var(--ink-soft); max-width: 52ch; }

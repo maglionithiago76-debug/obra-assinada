@@ -104,8 +104,8 @@
     };
     all(".abas button").forEach((b) => b.addEventListener("click", () => { prod = b.dataset.p; mostra(); }));
     mostra();
-    const todos = Object.values(m), lo = Math.min(...todos), hi = Math.max(...todos);
-    const e = byId("vol-essencial"); if (e) e.textContent = `De ${lo} a ${hi} obras públicas por mês, conforme produto e estado, + privadas`;
+    const todos = Object.keys(m).filter((k) => k.startsWith("concreto-")).map((k) => m[k]), lo = Math.min(...todos), hi = Math.max(...todos);
+    const e = byId("vol-essencial"); if (e) e.textContent = `Bloco e paver: de ${lo} a ${hi} obras públicas por mês em cada estado, + privadas`;
     const r = byId("vol-regiao"); if (r) r.textContent = `Ex.: bloco/paver em SC + RS + PR: ${m["concreto-SC"] + m["concreto-RS"] + m["concreto-PR"]} obras públicas no último mês, + privadas`;
   }
 
@@ -119,6 +119,8 @@
       ufs.forEach((u) => { const st = vaga(p, u); grade.append(linha(UF[u] || u, VAGA[st], st)); });
     });
     const abertas = V.vagas.filter((v) => v.st === "aberto").length, total = V.vagas.length;
+    // an all-open board only says nobody bought yet: it shows from the first taken slot on
+    byId("vagas").hidden = byId("nav-vagas").hidden = abertas === total;
     byId("vagas-resumo").textContent = abertas === total
       ? `Uma fábrica por produto em cada estado. Quadro real: hoje as ${total} vagas estão abertas, e quem entra primeiro escolhe a sua.`
       : `Uma fábrica por produto em cada estado. Quadro real: hoje ${abertas} das ${total} vagas estão abertas.`;
